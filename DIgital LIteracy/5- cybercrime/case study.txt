@@ -1,0 +1,34 @@
+Title: Rise of Phishing and UPI Fraud in India
+ Introduction
+
+Cybercrime has increased rapidly with the growth of digital payments. Two common types are phishing and UPI fraud, where attackers trick users into revealing sensitive information or transferring money.
+
+Case Description
+
+In a recent case, a college student received a message claiming to be from a bank. The message asked him to update his KYC details through a link.
+
+The link led to a fake website (phishing page).
+The student entered his bank details and OTP.
+Within minutes, money was deducted from his account using UPI transactions.
+# Modus Operandi (How the Fraud Happened)
+Fraudster sends a fake message/email (phishing).
+Victim clicks on a malicious link.
+Victim enters personal and banking details.
+Fraudster gains access and performs UPI transactions.
+# Impact
+Financial loss
+Mental stress and panic
+Loss of trust in digital platforms
+# Preventive Measures
+Never click on unknown links
+Do not share OTP, PIN, or passwords
+Verify official websites before entering details
+Use secure apps and enable alerts
+Be cautious of urgent or threatening messages
+# Legal Aspects (India)
+
+Cyber fraud cases can be reported under the IT Act 2000 and IPC sections related to cheating and fraud. Victims can report incidents on the National Cyber Crime Portal or helpline (1930).
+
+# Conclusion
+
+Phishing and UPI fraud are growing threats in the digital world. Awareness, caution, and basic digital literacy can help prevent such cybercrimes.
